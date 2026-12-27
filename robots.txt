@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Replace YOUR_DOMAIN with your deployed custom or Pages domain before indexing:
+# Sitemap: https://YOUR_DOMAIN/sitemap.xml

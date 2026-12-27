@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JMD Collections — Two Cities. One Fashion Destination.</title>
+  <meta name="description" content="From the iconic streets of Delhi's Karol Bagh to the trendsetting style of Mumbai, JMD Collections brings eyewear, sunglasses, footwear, sneakers, jewellery, rings, bracelets, chains and caps for Men, Women and Unisex under one roof." />
+  <meta name="keywords" content="JMD Collections, Delhi fashion, Karol Bagh streetwear, Mumbai fashion trends, sunglasses, eyewear, sneakers, sandals, rings, bracelets, chains, caps, unisex accessories, India" />
+  <meta property="og:title" content="JMD Collections — Two Cities. One Fashion Destination." />
+  <meta property="og:description" content="Delhi Vibes × Mumbai Trends. Eyewear, footwear, jewellery and fashion accessories for Men, Women and Unisex." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-editorial.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "JMD Collections",
+    "slogan": "Two Cities. One Fashion Destination.",
+    "description": "Delhi Vibes × Mumbai Trends. Fashion eyewear, footwear, jewellery, rings, bracelets, chains, caps and lifestyle accessories for Men, Women and Unisex.",
+    "currenciesAccepted": "INR"
+  }
+  </script>
+</head>
+<body data-root=".">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+  <!-- 1. Animated Brand Introduction Curtain (once per session, skippable) -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <p class="intro-curtain__eyebrow">Delhi Vibes × Mumbai Trends</p>
+    <div class="intro-curtain__title">JMD COLLECTIONS</div>
+    <div class="intro-curtain__line"></div>
+    <p class="intro-curtain__sub">Two Cities. One Fashion Destination.</p>
+    <button type="button" class="intro-curtain__skip" id="introSkipBtn">Skip Intro</button>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Brand announcement">
+    Men × Women × Unisex <span>•</span> Fashion For Everyone. Everything Under One Roof. <span>•</span> Preview Catalogue
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header site-header--transparent" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-primary" aria-label="Primary navigation">
+        <a class="nav-link" href="men/">Men</a>
+        <a class="nav-link" href="women/">Women</a>
+        <a class="nav-link" href="unisex/">Unisex</a>
+        <a class="nav-link" href="categories/">Shop All</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="menu-toggle__bars"><span></span><span></span><span></span></span>
+      </button>
+
+      <a class="brand-mark" href="./" aria-label="JMD Collections Home">
+        <span class="brand-mark__main">JMD</span>
+        <span class="brand-mark__sub">Collections</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="nav-primary" aria-label="Secondary navigation" style="margin-right:0.35rem;">
+          <a class="nav-link" href="about/">Story</a>
+          <a class="nav-link" href="contact/">Contact</a>
+          <a class="nav-link" href="admin/">Admin</a>
+        </nav>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search products (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-wa-general data-wa-subject="Header Concierge Enquiry" aria-label="WhatsApp concierge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile menu">
+    <div class="mobile-drawer__top">
+      <div class="brand-mark" style="align-items:flex-start;">
+        <span class="brand-mark__main">JMD</span>
+        <span class="brand-mark__sub" style="color:#DFCA99;">Collections</span>
+      </div>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close navigation menu" style="color:#F7F4EE;font-size:1.5rem;">&times;</button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <a class="mobile-drawer__link" href="men/">Shop Men <span>01</span></a>
+      <a class="mobile-drawer__link" href="women/">Shop Women <span>02</span></a>
+      <a class="mobile-drawer__link" href="unisex/">Shop Unisex <span>03</span></a>
+      <a class="mobile-drawer__link" href="categories/">All Categories <span>04</span></a>
+      <a class="mobile-drawer__link" href="about/">Brand Story <span>05</span></a>
+      <a class="mobile-drawer__link" href="contact/">Contact <span>06</span></a>
+      <a class="mobile-drawer__link" href="admin/">Admin Dashboard <span>07</span></a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <button type="button" class="btn btn--gold" data-open-search>Search Catalogue</button>
+      <p>DELHI VIBES × MUMBAI TRENDS.<br />FASHION FOR EVERYONE. EVERYTHING UNDER ONE ROOF.</p>
+    </div>
+  </aside>
+
+  <main id="mainContent">
+    <!-- 2. Hero Section -->
+    <section class="hero" aria-label="Hero campaign">
+      <div class="hero__media">
+        <img class="hero__img" src="assets/images/hero-editorial.jpg" alt="JMD Collections Delhi and Mumbai luxury streetwear editorial couple wearing sunglasses and layered gold chains" width="1920" height="1080" />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__coords" aria-hidden="true">
+        <span>28.6519° N — DELHI / KAROL BAGH</span>
+        <span>19.0760° N — MUMBAI / COAST</span>
+      </div>
+
+      <div class="hero__content">
+        <div>
+          <p class="eyebrow eyebrow--light hero__kicker hero-reveal" style="--delay:0.1s;">Men × Women × Unisex</p>
+          <h1 class="hero__title hero-reveal" style="--delay:0.22s;">
+            Two Cities.<br /><em>One Fashion</em><br />Destination.
+          </h1>
+          <p class="hero__subtitle hero-reveal" style="--delay:0.34s;">Delhi Vibes × Mumbai Trends.</p>
+          <p class="hero__desc hero-reveal" style="--delay:0.44s;">
+            From the iconic streets of Delhi to the trendsetting style of Mumbai, discover eyewear, footwear, jewellery and fashion accessories for everyone, all under one roof.
+          </p>
+          <div class="hero__ctas hero-reveal" style="--delay:0.54s;">
+            <a class="btn btn--gold" href="categories/">Explore Collections</a>
+            <a class="btn btn--outline-light" href="#campaign">Discover Your Style</a>
+          </div>
+        </div>
+
+        <aside class="hero__aside hero-reveal" style="--delay:0.62s;">
+          <span class="hero__aside-label">Brand Philosophy</span>
+          <p class="hero__aside-text">“Fashion for everyone. Everything under one roof.”</p>
+          <span class="hero__aside-meta">Eyewear • Footwear • Jewellery • Streetwear Essentials</span>
+        </aside>
+      </div>
+
+      <a class="hero__scroll" href="#campaign" aria-label="Scroll to Delhi × Mumbai campaign">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Fashion Marquee Banner -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>JMD Collections</span><i class="marquee__dot"></i>
+          <span>Delhi Vibes × Mumbai Trends</span><i class="marquee__dot"></i>
+          <span>Men × Women × Unisex</span><i class="marquee__dot"></i>
+          <span>Eyewear &amp; Sunglasses</span><i class="marquee__dot"></i>
+          <span>Sneakers &amp; Sandals</span><i class="marquee__dot"></i>
+          <span>Rings • Bracelets • Chains</span><i class="marquee__dot"></i>
+          <span>Caps &amp; Lifestyle Essentials</span><i class="marquee__dot"></i>
+        </div>
+        <div class="marquee__group">
+          <span>JMD Collections</span><i class="marquee__dot"></i>
+          <span>Delhi Vibes × Mumbai Trends</span><i class="marquee__dot"></i>
+          <span>Men × Women × Unisex</span><i class="marquee__dot"></i>
+          <span>Eyewear &amp; Sunglasses</span><i class="marquee__dot"></i>
+          <span>Sneakers &amp; Sandals</span><i class="marquee__dot"></i>
+          <span>Rings • Bracelets • Chains</span><i class="marquee__dot"></i>
+          <span>Caps &amp; Lifestyle Essentials</span><i class="marquee__dot"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Delhi × Mumbai Fashion Campaign -->
+    <section class="section section--ivory" id="campaign">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Signature Campaign</span>
+            <h2 class="section-title">The Energy of <em>Karol Bagh</em> Meets Coastal <em>Mumbai</em></h2>
+            <p class="section-header__desc">
+              Two style capitals shape India’s sharpest wardrobes. JMD Collections curates bold Delhi street confidence alongside effortless Mumbai modernism — tailored for accessible luxury.
+            </p>
+          </div>
+          <a class="btn-link" href="about/">Read Our Story &rarr;</a>
+        </div>
+
+        <div class="campaign-grid">
+          <article class="campaign-card reveal reveal--left">
+            <div class="campaign-card__media">
+              <img src="assets/images/campaign-delhi.jpg" alt="Delhi Karol Bagh inspired luxury streetwear editorial" loading="lazy" width="900" height="1200" />
+              <span class="campaign-card__index">Edit 01 • Delhi</span>
+            </div>
+            <div class="campaign-card__body">
+              <h3 class="campaign-card__city">Delhi Vibes</h3>
+              <p class="campaign-card__copy">
+                Rooted in the pulse and craftsmanship of Karol Bagh’s iconic fashion streets — heavy-frame acetate eyewear, layered Cuban chains, sculptural signet rings, and street-ready sneakers built to command every room.
+              </p>
+              <div class="campaign-card__tags">
+                <span class="tag-pill">Bold Acetate</span>
+                <span class="tag-pill">Layered Chains</span>
+                <span class="tag-pill">Court Sneakers</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="campaign-card campaign-card--offset reveal reveal--right">
+            <div class="campaign-card__media">
+              <img src="assets/images/campaign-mumbai.jpg" alt="Mumbai coastal modern luxury streetwear editorial" loading="lazy" width="900" height="1200" />
+              <span class="campaign-card__index">Edit 02 • Mumbai</span>
+            </div>
+            <div class="campaign-card__body">
+              <h3 class="campaign-card__city">Mumbai Trends</h3>
+              <p class="campaign-card__copy">
+                Inspired by breezy coastal promenades and late-evening gallery culture — sculptural cat-eye frames, warm champagne cuffs, clean minimalist sandals, and refined silhouettes designed for movement.
+              </p>
+              <div class="campaign-card__tags">
+                <span class="tag-pill">Cat-Eye Eyewear</span>
+                <span class="tag-pill">Gold Cuffs</span>
+                <span class="tag-pill">Sculpted Sandals</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4, 5, 6. Shop Men / Shop Women / Shop Unisex -->
+    <section class="section section--dark" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow eyebrow--light">Curated For Everyone</span>
+            <h2 class="section-title">Shop by <em>Collection</em></h2>
+            <p class="section-header__desc">
+              Dedicated destinations for Men, Women, and Unisex — with shared unisex essentials seamlessly discoverable across collections without duplicate records.
+            </p>
+          </div>
+          <a class="btn-link" href="categories/">View Entire Catalogue &rarr;</a>
+        </div>
+
+        <div class="triptych-grid">
+          <a class="audience-card reveal" href="men/">
+            <img class="audience-card__img" src="assets/images/collection-men.jpg" alt="Shop Men's streetwear accessories and eyewear" loading="lazy" width="900" height="1200" />
+            <div class="audience-card__overlay">
+              <span class="audience-card__num">01 / MEN</span>
+              <div>
+                <h3 class="audience-card__title">Shop Men</h3>
+                <p class="audience-card__desc">Architectural sunglasses, sneakers, sandals, signet rings, Cuban chains, caps and essentials.</p>
+                <span class="audience-card__cta">Explore Men &rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="audience-card reveal" style="--delay:0.1s;" href="women/">
+            <img class="audience-card__img" src="assets/images/collection-women.jpg" alt="Shop Women's sunglasses, jewellery and footwear" loading="lazy" width="900" height="1200" />
+            <div class="audience-card__overlay">
+              <span class="audience-card__num">02 / WOMEN</span>
+              <div>
+                <h3 class="audience-card__title">Shop Women</h3>
+                <p class="audience-card__desc">Sculptural eyewear, sandals, stacking rings, cuff bracelets, layered necklaces and lifestyle pieces.</p>
+                <span class="audience-card__cta">Explore Women &rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="audience-card reveal" style="--delay:0.2s;" href="unisex/">
+            <img class="audience-card__img" src="assets/images/collection-unisex.jpg" alt="Shop Unisex eyewear, chains, caps and streetwear essentials" loading="lazy" width="900" height="1200" />
+            <div class="audience-card__overlay">
+              <span class="audience-card__num">03 / UNISEX</span>
+              <div>
+                <h3 class="audience-card__title">Shop Unisex</h3>
+                <p class="audience-card__desc">Gender-fluid frames, heavyweight caps, everyday chains, rings and clean neutral footwear.</p>
+                <span class="audience-card__cta">Explore Unisex &rarr;</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Shop by Category -->
+    <section class="section section--white" id="categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Directory</span>
+            <h2 class="section-title">Shop by <em>Category</em></h2>
+            <p class="section-header__desc">Ten focused departments — built so every accessory under one roof is effortless to discover.</p>
+          </div>
+          <a class="btn-link" href="categories/">Filter Full Catalogue &rarr;</a>
+        </div>
+
+        <div class="category-grid reveal" id="homeCategoryGrid" aria-live="polite">
+          <!-- Populated dynamically from data/categories.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Trending Now -->
+    <section class="section section--ivory hairline-top" id="trending">
+      <div class="container">
+        <div class="demo-notice" data-demo-banner>
+          <span><strong>Demonstration Catalogue Active:</strong> Product names, pricing, images and stock counts below are clearly labelled placeholder entries for preview until real JMD Collections inventory is supplied.</span>
+          <a class="btn-link" href="admin/">Manage in Admin &rarr;</a>
+        </div>
+
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Most Explored</span>
+            <h2 class="section-title">Trending <em>Now</em></h2>
+            <p class="section-header__desc">Featured pieces uniting bold silhouettes with everyday wearability. Click any item to enquire directly via WhatsApp.</p>
+          </div>
+          <div class="filter-pills" id="homeTrendingTabs" role="tablist" aria-label="Filter trending products by collection">
+            <button type="button" class="filter-pill is-active" data-gender-tab="All">All</button>
+            <button type="button" class="filter-pill" data-gender-tab="Men">Men</button>
+            <button type="button" class="filter-pill" data-gender-tab="Women">Women</button>
+            <button type="button" class="filter-pill" data-gender-tab="Unisex">Unisex</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="homeTrendingGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. New Arrivals -->
+    <section class="section section--white hairline-top" id="new-arrivals">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Just Landed</span>
+            <h2 class="section-title">New <em>Arrivals</em></h2>
+          </div>
+          <a class="btn-link" href="categories/?filter=new">Shop All New &rarr;</a>
+        </div>
+        <div class="product-grid" id="homeNewArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 10. Bestsellers -->
+    <section class="section section--ivory hairline-top" id="bestsellers">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Signature Icons</span>
+            <h2 class="section-title">Curated <em>Bestsellers</em></h2>
+          </div>
+          <a class="btn-link" href="categories/?filter=bestseller">Explore All Bestsellers &rarr;</a>
+        </div>
+        <div class="product-grid" id="homeBestsellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- 11. Featured Collections Banner -->
+    <section class="featured-banner" aria-label="Featured accessories collection">
+      <img class="featured-banner__bg" src="assets/images/banner-accessories.jpg" alt="Curated obsidian and champagne-gold luxury accessories flat-lay" loading="lazy" width="1920" height="1080" />
+      <div class="featured-banner__scrim"></div>
+      <div class="container">
+        <div class="featured-banner__content reveal">
+          <span class="eyebrow eyebrow--light">Featured Collection</span>
+          <h2 class="section-title" style="margin-top:0.85rem;font-size:var(--text-2xl);">The Champagne &amp; <em>Obsidian</em> Edit</h2>
+          <p style="margin-top:1rem;color:rgba(247,244,238,0.82);max-width:520px;line-height:1.7;">
+            Minimalist jewellery, architectural black eyewear, and everyday carry essentials designed to move seamlessly from daytime Delhi errands to late-night Mumbai plans.
+          </p>
+          <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;">
+            <a class="btn btn--gold" href="unisex/">Shop Unisex Edit</a>
+            <button type="button" class="btn btn--outline-light" data-wa-general data-wa-subject="Styling Assistance — Champagne & Obsidian Edit">Ask a Stylist</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Fashion Editorial -->
+    <section class="section section--white" id="editorial">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Fashion Editorial</span>
+            <h2 class="section-title">Journal &amp; <em>Style Notes</em></h2>
+            <p class="section-header__desc">Practical guides to pairing eyewear, jewellery, headwear and footwear across India’s boldest urban climates.</p>
+          </div>
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-card reveal">
+            <div class="journal-card__media">
+              <img src="assets/images/prod-sunglasses-men.jpg" alt="Architectural square sunglasses on travertine stone" loading="lazy" width="800" height="600" />
+            </div>
+            <span class="journal-card__meta">Guide 01 • Eyewear</span>
+            <h3 class="journal-card__title">Choosing Frame Geometry for Everyday Streetwear</h3>
+            <p class="journal-card__excerpt">Balance structured square acetates with relaxed oversized outerwear, or soften tailored silhouettes with rounded amber titanium frames.</p>
+          </article>
+
+          <article class="journal-card reveal" style="--delay:0.1s;">
+            <div class="journal-card__media">
+              <img src="assets/images/prod-chains.jpg" alt="Layered champagne-gold chains on matte black stone" loading="lazy" width="800" height="600" />
+            </div>
+            <span class="journal-card__meta">Guide 02 • Layering</span>
+            <h3 class="journal-card__title">The Two-Chain Rule: Minimal Contrast, Maximum Presence</h3>
+            <p class="journal-card__excerpt">Pair a smooth herringbone collar piece with a textured mid-weight Cuban link over crisp heavyweight white or black tees.</p>
+          </article>
+
+          <article class="journal-card reveal" style="--delay:0.2s;">
+            <div class="journal-card__media">
+              <img src="assets/images/prod-sneakers.jpg" alt="Neutral minimalist streetwear sneakers" loading="lazy" width="800" height="600" />
+            </div>
+            <span class="journal-card__meta">Guide 03 • Footwear</span>
+            <h3 class="journal-card__title">Warm Neutrals: From Karol Bagh Markets to Marine Drive</h3>
+            <p class="journal-card__excerpt">Ivory, sand and charcoal court silhouettes transition effortlessly across denim, linen trousers and elevated travel looks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Brand Story -->
+    <section class="section section--ivory hairline-top" id="story">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-split__media reveal reveal--left">
+            <img src="assets/images/brand-showroom.jpg" alt="JMD Collections minimalist luxury showroom aesthetic" loading="lazy" width="1200" height="900" />
+          </div>
+          <div class="editorial-split__body reveal reveal--right">
+            <span class="eyebrow">Brand Story</span>
+            <h2 class="section-title">Affordable Luxury, <em>Zero Compromise</em> on Presence.</h2>
+            <p>
+              JMD Collections was born from a simple belief: discovering sharp, trend-forward eyewear, footwear, jewellery and streetwear accessories should never require jumping across ten disconnected shops or paying inflated luxury markups.
+            </p>
+            <p>
+              Drawing energy from Delhi’s iconic Karol Bagh shopping heritage and Mumbai’s coastal contemporary style, we bring Men’s, Women’s, and Unisex essentials together under one cohesive roof.
+            </p>
+            <div class="pillars-list">
+              <div>
+                <div class="pillar__title">Inclusive Curation</div>
+                <p class="pillar__desc">Thoughtful Men, Women &amp; Unisex pieces in one catalogue.</p>
+              </div>
+              <div>
+                <div class="pillar__title">Direct Concierge</div>
+                <p class="pillar__desc">Personal WhatsApp ordering with clear product IDs.</p>
+              </div>
+              <div>
+                <div class="pillar__title">Zero-Bloat Stack</div>
+                <p class="pillar__desc">Fast, open-web storefront designed for mobile shoppers.</p>
+              </div>
+              <div>
+                <div class="pillar__title">Honest Commerce</div>
+                <p class="pillar__desc">No fake reviews, no inflated metrics, transparent launch.</p>
+              </div>
+            </div>
+            <div style="margin-top:0.75rem;">
+              <a class="btn btn--primary" href="about/">Explore Our Full Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Customer Reviews (Genuine Reviews Only) -->
+    <section class="section section--white hairline-top" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Community Voices</span>
+            <h2 class="section-title">Genuine Customer <em>Reviews</em></h2>
+          </div>
+        </div>
+
+        <div id="homeReviewsContainer" class="reveal">
+          <div class="reviews-honest-panel">
+            <div>
+              <p class="reviews-honest-panel__note">We publish verified customer reviews only — never fabricated testimonials or stock ratings.</p>
+              <p class="reviews-honest-panel__sub">
+                As JMD Collections prepares its live launch catalogue, this section stays intentionally transparent. Once real orders are completed, verified buyer feedback added to <code>js/config.js</code> or Google Sheets will appear here automatically.
+              </p>
+            </div>
+            <div class="reviews-honest-panel__card">
+              <span class="eyebrow eyebrow--plain">Early Shopper?</span>
+              <h3 class="display-title" style="font-size:1.55rem;">Share Your JMD Look</h3>
+              <p style="font-size:0.84rem;color:#736B5F;">After receiving your order, message our concierge with your feedback and permission to feature your review.</p>
+              <a class="btn btn--outline-dark btn--sm" href="contact/">Submit Genuine Feedback</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. Instagram / Social Media Section -->
+    <section class="section section--dark" id="social">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow eyebrow--light">Social Lookbook</span>
+            <h2 class="section-title">Styled Across <em>Two Cities</em></h2>
+            <p class="section-header__desc">Connect your official Instagram handle in <span class="mono">js/config.js</span> — currently set to <span data-cfg-instagram></span>.</p>
+          </div>
+          <a class="btn-link" href="contact/">Follow &amp; Connect &rarr;</a>
+        </div>
+
+        <div class="social-grid reveal">
+          <a class="social-tile" href="men/"><img src="assets/images/collection-men.jpg" alt="JMD Men's lookbook frame" loading="lazy" /><span class="social-tile__caption">Shop Men</span></a>
+          <a class="social-tile" href="women/"><img src="assets/images/collection-women.jpg" alt="JMD Women's lookbook frame" loading="lazy" /><span class="social-tile__caption">Shop Women</span></a>
+          <a class="social-tile" href="unisex/"><img src="assets/images/collection-unisex.jpg" alt="JMD Unisex lookbook frame" loading="lazy" /><span class="social-tile__caption">Shop Unisex</span></a>
+          <a class="social-tile" href="categories/?category=sunglasses"><img src="assets/images/prod-sunglasses-women.jpg" alt="Cat-eye sunglasses editorial" loading="lazy" /><span class="social-tile__caption">Eyewear Edit</span></a>
+          <a class="social-tile" href="categories/?category=rings"><img src="assets/images/prod-rings.jpg" alt="Champagne gold signet rings" loading="lazy" /><span class="social-tile__caption">Signet Rings</span></a>
+          <a class="social-tile" href="categories/?category=caps"><img src="assets/images/prod-caps.jpg" alt="Structured streetwear caps" loading="lazy" /><span class="social-tile__caption">Caps &amp; Hats</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. Contact Section -->
+    <section class="section section--ivory" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Concierge &amp; Enquiries</span>
+            <h2 class="section-title" style="margin-top:0.75rem;">Connect With <em>JMD Collections</em></h2>
+            <p style="margin-top:0.9rem;color:#736B5F;max-width:460px;">
+              Questions on sizing, availability, bulk gifting, or Delhi / Mumbai style picks? Reach out via our enquiry form or prefilled WhatsApp concierge.
+            </p>
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="contact-info-item__label">WhatsApp Concierge</div>
+                <div data-cfg-whatsapp>Not yet configured (set in js/config.js)</div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-item__label">Business Email</div>
+                <div data-cfg-email>Add business email in js/config.js</div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-item__label">Operating Hours</div>
+                <div data-cfg-hours>Configure business hours in js/config.js</div>
+              </div>
+            </div>
+            <div style="margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <button type="button" class="btn btn--whatsapp" data-wa-general data-wa-subject="Homepage Contact Enquiry">Start WhatsApp Enquiry</button>
+              <a class="btn btn--outline-dark" href="contact/">Full Contact Page</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" data-enquiry-form novalidate>
+            <h3 class="display-title" style="font-size:1.75rem;">Send an Enquiry</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="homeName">Full Name *</label>
+                <input class="form-input" id="homeName" name="name" type="text" required placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="homeContact">Phone or Email *</label>
+                <input class="form-input" id="homeContact" name="contact" type="text" required placeholder="How should we reach you?" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="homeInterest">Collection Interest</label>
+              <select class="form-select" id="homeInterest" name="interest">
+                <option value="General Styling">General Styling &amp; Catalogue</option>
+                <option value="Men's Collection">Men's Collection</option>
+                <option value="Women's Collection">Women's Collection</option>
+                <option value="Unisex Collection">Unisex Collection</option>
+                <option value="Bulk / Event Gifting">Bulk / Event Gifting</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="homeMessage">Message *</label>
+              <textarea class="form-textarea" id="homeMessage" name="message" required placeholder="Mention any product ID, category or sizing question…"></textarea>
+            </div>
+            <label class="form-consent">
+              <input type="checkbox" name="consent" required />
+              <span>I consent to JMD Collections storing this enquiry solely to respond to my request.</span>
+            </label>
+            <button type="submit" class="btn btn--primary">Submit Enquiry</button>
+            <div class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 17. Premium Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-mark" style="align-items:flex-start;">
+            <span class="brand-mark__main" style="padding-left:0;">JMD</span>
+            <span class="brand-mark__sub" style="padding-left:0;">Collections</span>
+          </div>
+          <p>
+            TWO CITIES. ONE FASHION DESTINATION.<br />
+            DELHI VIBES × MUMBAI TRENDS.<br />
+            Eyewear, footwear, jewellery and lifestyle accessories for Men, Women and Unisex.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="men/">Shop Men</a></li>
+            <li><a href="women/">Shop Women</a></li>
+            <li><a href="unisex/">Shop Unisex</a></li>
+            <li><a href="categories/">All Categories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="categories/?category=sunglasses">Sunglasses</a></li>
+            <li><a href="categories/?category=sneakers">Sneakers &amp; Shoes</a></li>
+            <li><a href="categories/?category=rings">Rings &amp; Bracelets</a></li>
+            <li><a href="categories/?category=chains">Chains &amp; Necklaces</a></li>
+            <li><a href="categories/?category=caps">Caps &amp; Hats</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Brand</h4>
+          <ul>
+            <li><a href="about/">Brand Story</a></li>
+            <li><a href="contact/">Contact &amp; Concierge</a></li>
+            <li><a href="admin/">Admin Dashboard</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Launch Updates</h4>
+          <p style="font-size:0.84rem;color:rgba(247,244,238,0.68);">Get notified when our live Delhi × Mumbai drops replace the preview catalogue.</p>
+          <form class="footer-newsletter-form" data-newsletter-form>
+            <label class="sr-only" for="footerEmail">Email address</label>
+            <input id="footerEmail" type="email" required placeholder="Enter your email" />
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> JMD Collections. All rights reserved.</span>
+        <span>Built on ₹0 open-web architecture • Demonstration catalogue clearly marked</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/analytics.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/search.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

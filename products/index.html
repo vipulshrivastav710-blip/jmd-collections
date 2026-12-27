@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | JMD Collections</title>
+  <meta name="description" content="View detailed product specifications and send a prefilled WhatsApp enquiry directly to JMD Collections." />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-root="..">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div class="announcement-bar">Prefilled WhatsApp Ordering <span>•</span> Clear Product IDs <span>•</span> Men × Women × Unisex</div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-primary">
+        <a class="nav-link" href="../men/">Men</a>
+        <a class="nav-link" href="../women/">Women</a>
+        <a class="nav-link" href="../unisex/">Unisex</a>
+        <a class="nav-link" href="../categories/">Shop All</a>
+      </nav>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="menu-toggle__bars"><span></span><span></span><span></span></span>
+      </button>
+      <a class="brand-mark" href="../">
+        <span class="brand-mark__main">JMD</span>
+        <span class="brand-mark__sub">Collections</span>
+      </a>
+      <div class="header-actions">
+        <nav class="nav-primary" style="margin-right:0.35rem;">
+          <a class="nav-link" href="../about/">Story</a>
+          <a class="nav-link" href="../contact/">Contact</a>
+          <a class="nav-link" href="../admin/">Admin</a>
+        </nav>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="brand-mark__main">JMD</span>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close menu" style="color:#F7F4EE;font-size:1.5rem;">&times;</button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <a class="mobile-drawer__link" href="../">Home <span>00</span></a>
+      <a class="mobile-drawer__link" href="../men/">Shop Men <span>01</span></a>
+      <a class="mobile-drawer__link" href="../women/">Shop Women <span>02</span></a>
+      <a class="mobile-drawer__link" href="../unisex/">Shop Unisex <span>03</span></a>
+      <a class="mobile-drawer__link" href="../categories/">All Categories <span>04</span></a>
+      <a class="mobile-drawer__link" href="../about/">Brand Story <span>05</span></a>
+      <a class="mobile-drawer__link" href="../contact/">Contact <span>06</span></a>
+      <a class="mobile-drawer__link" href="../admin/">Admin <span>07</span></a>
+    </nav>
+    <div class="mobile-drawer__footer"><p>DELHI VIBES × MUMBAI TRENDS.</p></div>
+  </aside>
+
+  <main id="mainContent">
+    <section class="section section--tight">
+      <div class="container">
+        <div class="breadcrumb" id="pdpBreadcrumb" style="color:#736B5F;margin-bottom:2rem;">
+          <a href="../">Home</a> / <a href="../categories/">Catalogue</a> / <span>Loading…</span>
+        </div>
+        <div id="pdpMount">
+          <div class="pdp-grid">
+            <div class="pdp-main-img skeleton-shimmer"></div>
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+              <div class="skeleton-shimmer" style="height:24px;width:40%;"></div>
+              <div class="skeleton-shimmer" style="height:56px;width:90%;"></div>
+              <div class="skeleton-shimmer" style="height:120px;width:100%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory hairline-top">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__copy">
+            <span class="eyebrow">Pair It With</span>
+            <h2 class="section-title">Related <em>Pieces</em></h2>
+          </div>
+          <a class="btn-link" href="../categories/">View All &rarr;</a>
+        </div>
+        <div class="product-grid" id="pdpRelatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; <span data-year>2026</span> JMD Collections</span>
+        <div style="display:flex;gap:1.5rem;">
+          <a href="../men/">Men</a>
+          <a href="../women/">Women</a>
+          <a href="../unisex/">Unisex</a>
+          <a href="../categories/">Catalogue</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/config.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+  <script src="../js/whatsapp.js" defer></script>
+  <script src="../js/products.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Women | JMD Collections — Eyewear, Footwear, Jewellery &amp; Accessories</title>
+  <meta name="description" content="Explore JMD Collections Women's fashion accessories: cat-eye sunglasses, eyewear, footwear, sandals, fashion rings, bracelets, jewellery, chains, necklaces, caps and lifestyle essentials." />
+  <meta property="og:title" content="Shop Women | JMD Collections" />
+  <meta property="og:image" content="../assets/images/collection-women.jpg" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-root=".." data-collection-gender="Women">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div class="announcement-bar">Women's Edit <span>•</span> Delhi Vibes × Mumbai Trends <span>•</span> Unisex Essentials Discoverable Here</div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="nav-primary" aria-label="Primary navigation">
+        <a class="nav-link" href="../men/">Men</a>
+        <a class="nav-link is-active" href="../women/">Women</a>
+        <a class="nav-link" href="../unisex/">Unisex</a>
+        <a class="nav-link" href="../categories/">Shop All</a>
+      </nav>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="menu-toggle__bars"><span></span><span></span><span></span></span>
+      </button>
+      <a class="brand-mark" href="../">
+        <span class="brand-mark__main">JMD</span>
+        <span class="brand-mark__sub">Collections</span>
+      </a>
+      <div class="header-actions">
+        <nav class="nav-primary" style="margin-right:0.35rem;">
+          <a class="nav-link" href="../about/">Story</a>
+          <a class="nav-link" href="../contact/">Contact</a>
+          <a class="nav-link" href="../admin/">Admin</a>
+        </nav>
+        <button type="button" class="icon-btn" data-open-search aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="brand-mark__main">JMD</span>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close menu" style="color:#F7F4EE;font-size:1.5rem;">&times;</button>
+    </div>
+    <nav class="mobile-drawer__nav">
+      <a class="mobile-drawer__link" href="../">Home <span>00</span></a>
+      <a class="mobile-drawer__link" href="../men/">Shop Men <span>01</span></a>
+      <a class="mobile-drawer__link" href="../women/">Shop Women <span>02</span></a>
+      <a class="mobile-drawer__link" href="../unisex/">Shop Unisex <span>03</span></a>
+      <a class="mobile-drawer__link" href="../categories/">All Categories <span>04</span></a>
+      <a class="mobile-drawer__link" href="../about/">Brand Story <span>05</span></a>
+      <a class="mobile-drawer__link" href="../contact/">Contact <span>06</span></a>
+      <a class="mobile-drawer__link" href="../admin/">Admin <span>07</span></a>
+    </nav>
+    <div class="mobile-drawer__footer"><p>DELHI VIBES × MUMBAI TRENDS.</p></div>
+  </aside>
+
+  <main id="mainContent">
+    <section class="page-hero page-hero--with-bg">
+      <img class="page-hero__bg" src="../assets/images/collection-women.jpg" alt="JMD Collections Women's editorial" />
+      <div class="page-hero__scrim"></div>
+      <div class="container page-hero__inner">
+        <div class="breadcrumb"><a href="../">Home</a> / <span>Women</span></div>
+        <span class="eyebrow eyebrow--light">Collection 02</span>
+        <h1 class="page-hero__title" style="margin-top:0.65rem;">Shop <em>Women</em></h1>
+        <p class="page-hero__desc">Women's sunglasses, eyewear, footwear, sandals, fashion rings, bracelets, jewellery, chains, necklaces, caps and modern lifestyle essentials.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-notice" data-demo-banner>
+          <span><strong>Demonstration Catalogue:</strong> Items labelled <span class="badge badge--demo">Demo</span> are placeholder preview entries until real store stock and pricing are supplied.</span>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="colCategoryPills"></div>
+          <div class="filter-controls">
+            <input class="control-input" id="colSearch" type="search" placeholder="Search women's pieces…" aria-label="Search women's collection" />
+            <select class="control-select" id="colCategory" aria-label="Filter by category"></select>
+            <select class="control-select" id="colSort" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="newest">Sort: New Arrivals</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+            <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.78rem;color:#332E28;cursor:pointer;">
+              <input type="checkbox" id="colIncludeUnisex" checked style="accent-color:#0B0B0C;" />
+              Include Unisex
+            </label>
+            <span class="mono" id="colCount" style="color:#8E867A;"></span>
+          </div>
+        </div>
+
+        <div class="product-grid" id="collectionProductGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; <span data-year>2026</span> JMD Collections • Shop Women</span>
+        <div style="display:flex;gap:1.5rem;">
+          <a href="../men/">Shop Men</a>
+          <a href="../unisex/">Shop Unisex</a>
+          <a href="../categories/">All Categories</a>
+          <a href="../admin/">Admin</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/config.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+  <script src="../js/whatsapp.js" defer></script>
+  <script src="../js/products.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

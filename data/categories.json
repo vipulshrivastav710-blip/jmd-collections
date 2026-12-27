@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sunglasses",
+    "name": "Sunglasses",
+    "slug": "sunglasses",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-sunglasses-men.jpg",
+    "description": "Architectural acetate and titanium silhouettes inspired by Delhi rooftops and Mumbai coastlines."
+  },
+  {
+    "id": "eyewear",
+    "name": "Eyewear",
+    "slug": "eyewear",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-sunglasses-unisex.jpg",
+    "description": "Minimalist optical and amber-tinted daily frames engineered for all-day urban wear."
+  },
+  {
+    "id": "sneakers",
+    "name": "Sneakers",
+    "slug": "sneakers",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-sneakers.jpg",
+    "description": "Clean low-top court profiles and elevated street silhouettes in warm neutral tones."
+  },
+  {
+    "id": "footwear",
+    "name": "Shoes & Sandals",
+    "slug": "footwear",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-sandals.jpg",
+    "description": "Sculptural leather sandals, modern slides, and versatile footwear built for movement."
+  },
+  {
+    "id": "rings",
+    "name": "Rings",
+    "slug": "rings",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-rings.jpg",
+    "description": "Brushed steel and champagne-gold signets, stacked bands, and sculpted statement pieces."
+  },
+  {
+    "id": "bracelets",
+    "name": "Bracelets",
+    "slug": "bracelets",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-bracelets.jpg",
+    "description": "Refined cuffs, woven links, and sleek everyday stacks finished in muted gold and silver."
+  },
+  {
+    "id": "chains",
+    "name": "Chains & Necklaces",
+    "slug": "chains",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-chains.jpg",
+    "description": "Layered Cuban links, fluid herringbones, and minimal pendant necklaces for effortless styling."
+  },
+  {
+    "id": "jewellery",
+    "name": "Fashion Jewellery",
+    "slug": "jewellery",
+    "genders": ["Women", "Unisex"],
+    "image": "assets/images/collection-women.jpg",
+    "description": "Modern hoops, pearl-accented drops, and occasion-ready minimal accents."
+  },
+  {
+    "id": "caps",
+    "name": "Caps & Hats",
+    "slug": "caps",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-caps.jpg",
+    "description": "Structured heavyweight cotton caps and minimalist bucket silhouettes in neutral washes."
+  },
+  {
+    "id": "lifestyle",
+    "name": "Lifestyle Essentials",
+    "slug": "lifestyle",
+    "genders": ["Men", "Women", "Unisex"],
+    "image": "assets/images/prod-lifestyle.jpg",
+    "description": "Cardholders, eyewear cases, and everyday streetwear accessories under one roof."
+  }
+]

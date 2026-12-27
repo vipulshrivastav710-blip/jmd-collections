@@ -1,0 +1,183 @@
+/* ==========================================================================
+   JMD COLLECTIONS — Lightweight CSS Animations & Micro-Interactions
+   Zero paid libraries. Respects prefers-reduced-motion.
+   ========================================================================== */
+
+@keyframes heroZoom {
+  0% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1.01);
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes introLineGrow {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  100% {
+    width: min(260px, 60vw);
+    opacity: 1;
+  }
+}
+
+@keyframes introFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollPulse {
+  0%, 100% {
+    transform: scaleX(0.6);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+/* Intro Curtain Sequence */
+.intro-curtain:not(.is-hidden) .intro-curtain__eyebrow {
+  animation: introFadeUp 0.7s var(--ease-luxury) 0.1s both;
+}
+
+.intro-curtain:not(.is-hidden) .intro-curtain__title {
+  animation: introFadeUp 0.85s var(--ease-luxury) 0.22s both;
+}
+
+.intro-curtain:not(.is-hidden) .intro-curtain__line {
+  animation: introLineGrow 0.9s var(--ease-luxury) 0.4s both;
+}
+
+.intro-curtain:not(.is-hidden) .intro-curtain__sub {
+  animation: introFadeUp 0.8s var(--ease-luxury) 0.55s both;
+}
+
+/* Hero Ambient Motion */
+.hero__img {
+  animation: heroZoom 14s var(--ease-soft) forwards;
+}
+
+.hero__scroll-line {
+  transform-origin: right;
+  animation: scrollPulse 2.4s ease-in-out infinite;
+}
+
+.hero-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  animation: introFadeUp 0.95s var(--ease-luxury) var(--delay, 0.2s) forwards;
+}
+
+/* Continuous Marquee */
+.marquee__track {
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+/* Scroll-Triggered Reveals (Intersection Observer) */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.85s var(--ease-luxury), transform 0.85s var(--ease-luxury);
+  transition-delay: var(--delay, 0s);
+  will-change: opacity, transform;
+}
+
+.reveal--left {
+  transform: translateX(-28px);
+}
+
+.reveal--right {
+  transform: translateX(28px);
+}
+
+.reveal--scale {
+  transform: scale(0.96);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Button Sheen Micro-Interaction */
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.22) 50%, transparent 70%);
+  transform: translateX(-115%);
+  transition: transform 0.75s var(--ease-luxury);
+  pointer-events: none;
+}
+
+.btn:hover::after {
+  transform: translateX(115%);
+}
+
+/* Skeleton Loader for Product Grids */
+.skeleton-card {
+  border: 1px solid var(--color-border-light);
+  background: var(--color-white);
+  overflow: hidden;
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, var(--color-stone) 25%, var(--color-ivory) 50%, var(--color-stone) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal,
+  .hero-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .marquee__track {
+    animation: none !important;
+  }
+}
