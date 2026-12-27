@@ -61,6 +61,13 @@
 
 ---
 
-## 5. Production Deployment Verification (Pending Live URL)
+## 5. Production Deployment Verification (`https://jmd-collections.pages.dev`)
 
-Once deployed to **Cloudflare Pages Free**, post-deployment verification results against the live `https://jmd-collections.pages.dev` URL will be appended here.
+- **Host:** Cloudflare Pages Free (`jmd-collections`, connected to `vipulshrivastav710-blip/jmd-collections` `main` branch, zero build command, root output)
+- **Deployment ID:** `1d6ef468-74f6-4260-9322-6cab1ee7e9a4` (`queued` → `initialize` → `clone_repo` → `build` → `deploy`: all `success`)
+- **HTTP & Security Header Probe (13 routes):**
+  - `200 OK` on `/`, `/men/`, `/women/`, `/unisex/`, `/categories/`, `/products/?id=JMD-SG-001`, `/about/`, `/contact/`, `/admin/`, `/sitemap.xml`, `/robots.txt`, `/manifest.webmanifest`
+  - `404` on `/nonexistent-page-check` (custom `404.html` served)
+  - `Content-Security-Policy` and `X-Content-Type-Options: nosniff` active across all routes
+  - `X-Robots-Tag: noindex, nofollow` active on `/admin/`
+- **Live Headless Chrome QA against `https://jmd-collections.pages.dev`:** **`18 passed, 0 failed`** (`43/43` homepage images loaded, all collection filters, search overlay, WhatsApp concierge modal, PDP, Contact form, Admin Sandbox 24 SKUs & separated Analytics, `390×844` mobile layout with zero overflow, `0` console errors, `0` failed requests).

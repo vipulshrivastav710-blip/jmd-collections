@@ -1,38 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace https://YOUR_DOMAIN with your live production domain -->
   <url>
-    <loc>https://YOUR_DOMAIN/</loc>
+    <loc>https://jmd-collections.pages.dev/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/men/</loc>
+    <loc>https://jmd-collections.pages.dev/men/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/women/</loc>
+    <loc>https://jmd-collections.pages.dev/women/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/unisex/</loc>
+    <loc>https://jmd-collections.pages.dev/unisex/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/categories/</loc>
+    <loc>https://jmd-collections.pages.dev/categories/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/about/</loc>
+    <loc>https://jmd-collections.pages.dev/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN/contact/</loc>
+    <loc>https://jmd-collections.pages.dev/contact/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
